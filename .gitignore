@@ -1,0 +1,20 @@
+# Material y datos locales
+/Practica_1_resuelta.ipynb
+/bank_full(1).csv
+/bank-full.csv
+/bank.zip
+/bank+marketing.zip
+
+# Entornos, cachés y configuración local
+/.venv/
+/venv/
+__pycache__/
+.ipynb_checkpoints/
+.env
+.env.*
+/.vscode/
+/.idea/
+
+# Archivos generados por la práctica original
+/figuras/
+/resultados_metricas.json
